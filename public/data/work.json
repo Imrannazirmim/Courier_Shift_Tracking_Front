@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "step": "Book Your Pickup",
+        "description": "Schedule a pickup by selecting your location and preferred time."
+    },
+    {
+        "id": 2,
+        "step": "We Collect Your Parcel",
+        "description": "Our rider arrives at your doorstep to collect the package safely."
+    },
+    {
+        "id": 3,
+        "step": "Parcel In Transit",
+        "description": "Your shipment is processed and moved through our secure delivery network."
+    },
+    {
+        "id": 4,
+        "step": "Delivered to Destination",
+        "description": "The parcel is delivered to the recipient with real-time tracking updates."
+    }
+]
