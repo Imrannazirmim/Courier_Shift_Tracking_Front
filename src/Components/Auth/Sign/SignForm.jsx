@@ -7,13 +7,13 @@ import Divider from "../../Common/Divider";
 import RegisterLink from "./RegisterLink.jsx";
 
 const SignForm = () => {
-    const { signInUser, UserGoogleSignIn } = useAuth();
+    const { signInUser, signInWithGoogle } = useAuth();
     const navigate = useNavigate();
 
     const {
         register,
         handleSubmit,
-        formState: { errors },
+        // formState: { errors },
     } = useForm();
 
     const handleSignForm = async (data) => {
@@ -31,7 +31,7 @@ const SignForm = () => {
 
     const handleGoogleLogin = async () => {
         try {
-            await UserGoogleSignIn();
+            await signInWithGoogle();
             toast.success("google login successfull");
             setTimeout(() => {
                 navigate("/");
